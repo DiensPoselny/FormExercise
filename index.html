@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Character creator</title>
+</head>
+<body>
+    <header>
+        <h1>Character creator</h1>
+    </header>
+    <main>
+        <div class="form-container">
+            <form>
+                <fieldset>
+                    <legend>Core Identity</legend>
+                    <div class="form-group">
+                    <label for="name">Name:</label> <input type="text" id="name" name="name">
+                    </div>
+                    <div class="form-group">
+                    <label for="alias">Alias:</label> <input type="text" id="alias" name="alias">
+                    </div>
+                    <div class="form-group">
+                    <label for="secret-identity">Secret Identity:</label> <input type="text" id="secret-identity" name="secret-identity">
+                    </div>
+                    <div class="form-group">
+                    <label for="hometown">Hometown:</label> <input type="text" id="hometown" name="hometown">
+                    </div>
+                    <div class="form-group">
+                    <label for="origin">World/Origin:</label> <select id="origin" name="origin">
+                    <option value="">--Select Origin--</option>
+                    <option value="earth">Earth</option>
+                    <option value="Soul Realm">Soul Realm</option>
+                    </select>
+                    </div>
+                    <div class="Role-section">
+                    <label>Role</label> <div class="radio-group">
+                    <label><input type="radio" name="Role" value="Non-Sorcerer"> Non-Sorcerer</label>
+                    <label><input type="radio" name="Role" value="Sorcerer"> Sorcerer</label>
+                    <label><input type="radio" name="Role" value="Curse"> Curse</label>
+                    <label><input type="radio" name="Role" value="Curse-User"> Curse-User</label>
+                    <label><input type="radio" name="Role" value="Manager"> Manager</label> </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Stats and Abilities</legend>
+                    <div class="form-group">
+                    <label for="power-level">Power Level:</label> <select id="power-level" name="power-level">
+                    <option value="">--Select Rank--</option>
+                    <option value="special-grade">Special Grade</option>
+                    <option value="grade 1">Grade 1</option>
+                    <option value="grade 2">Grade 2</option>
+                    <option value="grade 3">Grade 3</option>
+                    <option value="grade 4">Grade 4</option>
+                    </select>
+                    </div>
+                    <div class="form-group">
+                    <label for="age">Age:</label> <input type="number" id="age" name="age">
+                    </div>
+                    <div class="form-group">
+                    <label for="awakening">Date of Awakening:</label> <input type="date" id="awakening" name="awakening">
+                    </div>
+                    <div class="Technique-section">
+                        <label>Techniques</label>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox" name="technique" value="divergent-fist"> Divergent Fist</label>
+                        <label><input type="checkbox" name="technique" value="limitless-technique"> Limitless Technique</label>
+                        <label><input type="checkbox" name="technique" value="blood-manipulation"> Blood Manipulation</label>
+                        <label><input type="checkbox" name="technique" value="boogie-woogie"> Boogie Woogie</label>
+                        <label><input type="checkbox" name="technique" value="strawdoll-technique"> Straw Doll Technique</label>
+                        <label><input type="checkbox" name="technique" value="ten-shadows"> Ten Shadows</label>
+                        <label><input type="checkbox" name="technique" value="shrine"> Shrine</label>
+                        <label><input type="checkbox" name="technique" value="idle-tranfiguration"> Idle Tranfiguration</label>
+                    </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Other Details</legend>
+                    <div class="form-group">
+                        <label for="portrait">Upload Portrait:</label> <input type="file" id="portrait" name="portrait">
+                    </div> 
+                    <div class="form-group">
+                        <label for="image-url">Reference Image URL:</label> <input type="url" id="image-url" name="image-url" placeholder="https://example.com/image.png">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Creator's Email:</label> <input type="email" id="email" name="email">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="backstory">Backstory:</label> <textarea id="backstory" name="backstory" rows="4" placeholder="My backstory is..."></textarea>
+                    </div>
+                </fieldset>
+                <button type="submit" class="submit-btn">Finalize Character</button>
+                </form>
+            </div>
+        
+    
+
+
+    </main>
+
+
+</body>
+</html>
